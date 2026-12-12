@@ -1,0 +1,6 @@
+{
+  "name": "ClipForge",
+  "description": "AI-powered multi-clip video editor, scene-to-video studio, auto-captioner, and multi-platform exporter for TikTok, YouTube Shorts, and Facebook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

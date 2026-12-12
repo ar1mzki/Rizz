@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClipForge</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_clipper">Auto-Clip</string>
+    <string name="nav_scenes">Scenes</string>
+    <string name="nav_export">Export</string>
+    <string name="studio_tagline">AI Multi-Clipper &amp; Viral Scene Engine</string>
+    <string name="action_pick_video">Select Source Video</string>
+    <string name="action_ai_split">AI Auto-Split</string>
+    <string name="action_even_split">Quick Split</string>
+    <string name="action_generate_scenes">Generate Storyboard</string>
+    <string name="action_render_video">Render &amp; Format</string>
+    <string name="action_export_all">Export Batch</string>
+    <string name="action_save_gallery">Save to Gallery</string>
+    <string name="action_share_tiktok">TikTok</string>
+    <string name="action_share_shorts">YT Shorts</string>
+    <string name="action_share_facebook">Facebook</string>
+</resources>
